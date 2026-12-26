@@ -6,7 +6,7 @@ on:
     - cron: "17 3,7,10,19,23 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, surf-banner]
     paths: ["scripts/**", ".github/workflows/surf.yml"]
 
 permissions:
@@ -28,6 +28,9 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/surf.mjs seq-beach-check
+      - run: node scripts/commits.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Save the new banner
         run: |
           git config user.name "github-actions[bot]"
