@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Commits per day over the last 30 days: 14 in total, with the most on 25 Dec (10)." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">
-  <text x="4" y="24" font-size="22" font-weight="600" fill="#f0f6fc">14 public commits in the last 30 days</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Commits per day over the last 30 days: 16 in total, with the most on 25 Dec (10)." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">
+  <text x="4" y="24" font-size="22" font-weight="600" fill="#f0f6fc">16 public commits in the last 30 days</text>
   <path d="M72 264H708" stroke="#3d444d"/><text x="62" y="270" text-anchor="end" fill="#9198a1">0</text>
   <path d="M72 225.6H708" stroke="#3d444d"/><text x="62" y="231.6" text-anchor="end" fill="#9198a1">2</text>
   <path d="M72 187.2H708" stroke="#3d444d"/><text x="62" y="193.2" text-anchor="end" fill="#9198a1">4</text>
@@ -7,7 +7,7 @@
   <path d="M72 110.39999999999998H708" stroke="#3d444d"/><text x="62" y="116.39999999999998" text-anchor="end" fill="#9198a1">8</text>
   <path d="M72 72H708" stroke="#3d444d"/><text x="62" y="78" text-anchor="end" fill="#9198a1">10</text>
   <path fill="#c6d15f" d="M669.204 264V76q0 -4 4 -4H679.1959999999999q4 0 4 4V264Z"/>
-  <path fill="#c6d15f" d="M690.404 264V191.2q0 -4 4 -4H700.396q4 0 4 4V264Z"/>
+  <path fill="#c6d15f" d="M690.404 264V152.8q0 -4 4 -4H700.396q4 0 4 4V264Z"/>
   <text x="676.1999999999999" y="64" text-anchor="middle" font-weight="600" fill="#f0f6fc">10</text>
   <text x="103.8" y="290" text-anchor="middle" fill="#9198a1">28 Nov</text>
   <text x="252.2" y="290" text-anchor="middle" fill="#9198a1">5 Dec</text>
