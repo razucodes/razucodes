@@ -2,7 +2,7 @@
 
 I keep systems running and build the tools that help. I make small, tested web apps, run them in Docker and ship them through CI. I'm looking for IT support, junior DevOps and junior developer roles in Brisbane.
 
-That banner is live. A few times a day, a [GitHub Action](.github/workflows/surf.yml) checks 13 beaches from the Gold Coast to Noosa and redraws it. The waves get bigger with the swell, and the sky follows the time in Brisbane. It runs on the scoring code from my SEQ Beach Check project.
+That banner is live. A few times a day, a [GitHub Action](.github/workflows/update.yml) checks 13 beaches from the Gold Coast to Noosa and redraws it. The waves get bigger with the swell, and the sky follows the time in Brisbane. It runs on the scoring code from my SEQ Beach Check project.
 
 ### Things I've built
 
@@ -14,6 +14,13 @@ That banner is live. A few times a day, a [GitHub Action](.github/workflows/surf
 
 **[Support Desk](https://github.com/razucodes/support-desk)** is an IT help desk where every ticket has a due time, and nobody can skip a step to close one early. [Try it](https://support-desk-bmxm.onrender.com)<br>
 <sub>Express · PostgreSQL · React · Playwright · Docker</sub>
+
+### What I've been committing
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg">
+  <img src="assets/commits-light.svg" width="100%" alt="Bar chart of my public commits per day over the last 30 days">
+</picture>
 
 ### Away from the keyboard
 
