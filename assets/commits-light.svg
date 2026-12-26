@@ -6,8 +6,8 @@
   <path d="M72 148.8H708" stroke="#d1d9e0"/><text x="62" y="154.8" text-anchor="end" fill="#59636e">6</text>
   <path d="M72 110.39999999999998H708" stroke="#d1d9e0"/><text x="62" y="116.39999999999998" text-anchor="end" fill="#59636e">8</text>
   <path d="M72 72H708" stroke="#d1d9e0"/><text x="62" y="78" text-anchor="end" fill="#59636e">10</text>
-  <path fill="#257de0" d="M669.204 264V76q0 -4 4 -4H679.1959999999999q4 0 4 4V264Z"/>
-  <path fill="#257de0" d="M690.404 264V191.2q0 -4 4 -4H700.396q4 0 4 4V264Z"/>
+  <path fill="#7d8c1c" d="M669.204 264V76q0 -4 4 -4H679.1959999999999q4 0 4 4V264Z"/>
+  <path fill="#7d8c1c" d="M690.404 264V191.2q0 -4 4 -4H700.396q4 0 4 4V264Z"/>
   <text x="676.1999999999999" y="64" text-anchor="middle" font-weight="600" fill="#1f2328">10</text>
   <text x="103.8" y="290" text-anchor="middle" fill="#59636e">28 Nov</text>
   <text x="252.2" y="290" text-anchor="middle" fill="#59636e">5 Dec</text>
