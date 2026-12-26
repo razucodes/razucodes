@@ -8,8 +8,8 @@ const DAYS = 30;
 const DAY_MS = 86_400_000;
 
 const THEMES = {
-  light: { bar: "#257de0", text: "#1f2328", muted: "#59636e", grid: "#d1d9e0" },
-  dark: { bar: "#338ced", text: "#f0f6fc", muted: "#9198a1", grid: "#3d444d" },
+  light: { bar: "#7d8c1c", text: "#1f2328", muted: "#59636e", grid: "#d1d9e0" },
+  dark: { bar: "#c6d15f", text: "#f0f6fc", muted: "#9198a1", grid: "#3d444d" },
 };
 
 const W = 720;

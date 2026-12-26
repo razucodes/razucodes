@@ -16,20 +16,6 @@ I build web apps end to end: a React front end, a Node.js API, a PostgreSQL data
 </picture>
 </p>
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Table of which tools each project uses. TypeScript, React, Vitest and GitHub Actions are in all three." width="100%">
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg">
-  <img src="assets/code-light.svg" alt="Bar charts of lines of front end, server, test and setup code in each project" width="100%">
-</picture>
-</p>
-
 <details>
 <summary>Skills as text</summary>
 
@@ -39,6 +25,29 @@ I build web apps end to end: a React front end, a Node.js API, a PostgreSQL data
 - **Shipping:** Docker, GitHub Actions, Prometheus
 
 </details>
+
+## In numbers
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shares-dark.svg">
+  <img src="assets/shares-light.svg" alt="Pie chart of my code by part, and donut chart of it by language" width="100%">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" alt="Line graph of my contributions over the last 12 months, as a running total" width="100%">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg">
+  <img src="assets/commits-light.svg" width="100%" alt="Bar chart of my public commits per day over the last 30 days">
+</picture>
+</p>
 
 ## Projects
 
@@ -60,9 +69,18 @@ Watches websites and APIs, and shows their health on a public status page. Three
 
 `Fastify` `PostgreSQL` `React` `TypeScript` `Docker` `Prometheus`
 
-## Commits
+### How they compare
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg">
-  <img src="assets/commits-light.svg" width="100%" alt="Bar chart of my public commits per day over the last 30 days">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Table of which tools each project uses. TypeScript, React, Vitest and GitHub Actions are in all three." width="100%">
 </picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg">
+  <img src="assets/code-light.svg" alt="Bar charts of lines of front end, server, test and setup code in each project" width="100%">
+</picture>
+</p>
