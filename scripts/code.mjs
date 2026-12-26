@@ -130,8 +130,8 @@ function shares(projects, theme) {
   const [parts, languages] = [sum("lines", PARTS), sum("languages", LANGUAGES)];
   const say = (slices) => slices.map(([name, n]) => `${name} ${n}`).join(", ");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" role="img" aria-label="Lines of code in my projects. By part: ${say(parts)}. By language: ${say(languages)}." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">
-  ${pie(0, "What I write", parts, 0, c)}
-  ${pie(405, "Languages", languages, 54, c)}
+  ${pie(0, "My code by part", parts, 0, c)}
+  ${pie(405, "My code by language", languages, 54, c)}
 </svg>
 `;
 }

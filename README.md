@@ -69,8 +69,6 @@ Watches websites and APIs, and shows their health on a public status page. Three
 
 `Fastify` `PostgreSQL` `React` `TypeScript` `Docker` `Prometheus`
 
-### How they compare
-
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
