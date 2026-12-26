@@ -7,6 +7,39 @@
 
 I build web apps end to end: a React front end, a Node.js API, a PostgreSQL database, and the tests and Docker setup that go with them.
 
+## Skills
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="Tools I use for front end, back end, testing and shipping. The same list is written out below." width="100%">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Table of which tools each project uses. TypeScript, React, Vitest and GitHub Actions are in all three." width="100%">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg">
+  <img src="assets/code-light.svg" alt="Bar charts of lines of front end, server, test and setup code in each project" width="100%">
+</picture>
+</p>
+
+<details>
+<summary>Skills as text</summary>
+
+- **Front end:** TypeScript, React, Next.js, Astro, HTML, CSS, Vite
+- **Back end:** Node.js, Express, Fastify, PostgreSQL
+- **Testing:** Vitest, React Testing Library, Playwright, ESLint
+- **Shipping:** Docker, GitHub Actions, Prometheus
+
+</details>
+
 ## Projects
 
 ### [SEQ Beach Check](https://github.com/razucodes/seq-beach-check)
@@ -33,10 +66,3 @@ Watches websites and APIs, and shows their health on a public status page. Three
   <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg">
   <img src="assets/commits-light.svg" width="100%" alt="Bar chart of my public commits per day over the last 30 days">
 </picture>
-
-## Tools I use
-
-- **Front end:** TypeScript, React, Next.js, Astro, HTML and CSS
-- **Back end:** Node.js, Express, Fastify, PostgreSQL
-- **Testing:** Vitest, React Testing Library, Playwright
-- **Shipping:** Docker, GitHub Actions, Prometheus

@@ -25,12 +25,14 @@ jobs:
       - run: node scripts/commits.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Save the new chart
+      - run: node scripts/code.mjs
+        continue-on-error: true # a failure keeps the last good chart
+      - name: Save the new charts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
           git diff --cached --quiet && exit 0
-          git commit -m "Update commit chart"
+          git commit -m "Update charts"
           git pull --rebase
           git push
