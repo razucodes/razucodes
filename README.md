@@ -30,6 +30,13 @@ I build web apps end to end: a React front end, a Node.js API, a PostgreSQL data
 
 <p>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
+  <img src="assets/calendar-light.svg" alt="Calendar of my contributions over the last 12 months, one square per day" width="100%">
+</picture>
+</p>
+
+<p>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/shares-dark.svg">
   <img src="assets/shares-light.svg" alt="Pie chart of my code by part, and donut chart of it by language" width="100%">
 </picture>
