@@ -1,35 +1,22 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Razu Codes. Full-stack web apps in TypeScript." width="100%">
-</picture>
-</p>
+<a href="https://razucodes.github.io/seq-beach-check/"><img src="assets/banner.svg" width="100%" alt="Raju Lamsal, IT support, DevOps and web development in Brisbane, with a surf scene showing the best beach nearby"></a>
 
-I build web apps end to end: a React front end, a Node.js API, a PostgreSQL database, and the tests and Docker setup that go with them.
+I keep systems running and build the tools that help. I make small, tested web apps, run them in Docker and ship them through CI. I'm looking for IT support, junior DevOps and junior developer roles in Brisbane.
 
-## Projects
+That banner is live. A few times a day, a [GitHub Action](.github/workflows/surf.yml) checks 13 beaches from the Gold Coast to Noosa and redraws it. The waves get bigger with the swell, and the sky follows the time in Brisbane. It runs on the scoring code from my SEQ Beach Check project.
 
-### [SEQ Beach Check](https://github.com/razucodes/seq-beach-check)
+### Things I've built
 
-Live surf, wind and UV for 13 South East Queensland beaches, each scored out of 10. The score knows which way a beach faces, so offshore wind counts for more than onshore. **[Open the live site →](https://razucodes.github.io/seq-beach-check/)**
+**[SEQ Beach Check](https://github.com/razucodes/seq-beach-check)** tells you which beach is worth the drive. It scores live swell, wind and UV out of 10, and knows an offshore wind from an onshore one. [Try it](https://razucodes.github.io/seq-beach-check/)<br>
+<sub>Next.js · React · TypeScript · Vitest</sub>
 
-`Next.js` `React` `TypeScript` `Vitest` `GitHub Pages`
+**[Uptime Desk](https://github.com/razucodes/uptime-desk)** watches websites and APIs. Three failed checks in a row open an incident, and the first success closes it.<br>
+<sub>Fastify · PostgreSQL · React · Docker · Prometheus</sub>
 
-### [Support Desk](https://github.com/razucodes/support-desk)
+**[Support Desk](https://github.com/razucodes/support-desk)** is an IT help desk where every ticket has a due time, and nobody can skip a step to close one early. [Try it](https://support-desk-bmxm.onrender.com)<br>
+<sub>Express · PostgreSQL · React · Playwright · Docker</sub>
 
-An IT help desk where staff raise tickets and agents work through them. The server enforces who can see what and which status changes are allowed, and every ticket gets a due time from its priority.
+### Away from the keyboard
 
-`Express` `PostgreSQL` `React` `TypeScript` `Docker` `Playwright`
+Science documentaries, cooking my favourite food, and travelling.
 
-### [Uptime Desk](https://github.com/razucodes/uptime-desk)
-
-Watches websites and APIs, and shows their health on a public status page. Three failed checks in a row open an incident, and the first success closes it.
-
-`Fastify` `PostgreSQL` `React` `TypeScript` `Docker` `Prometheus`
-
-## Tools I use
-
-- **Front end:** TypeScript, React, Next.js, Astro, HTML and CSS
-- **Back end:** Node.js, Express, Fastify, PostgreSQL
-- **Testing:** Vitest, React Testing Library, Playwright
-- **Shipping:** Docker, GitHub Actions, Prometheus
+[Portfolio](https://portfolio.razucodes.com) · [LinkedIn](https://linkedin.com/in/rajulamsal)
