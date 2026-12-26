@@ -27,6 +27,13 @@ Watches websites and APIs, and shows their health on a public status page. Three
 
 `Fastify` `PostgreSQL` `React` `TypeScript` `Docker` `Prometheus`
 
+## Commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg">
+  <img src="assets/commits-light.svg" width="100%" alt="Bar chart of my public commits per day over the last 30 days">
+</picture>
+
 ## Tools I use
 
 - **Front end:** TypeScript, React, Next.js, Astro, HTML and CSS

@@ -1,0 +1,36 @@
+name: Update profile
+
+on:
+  schedule:
+    # 5:17 am, 9:17 am, 1:17 pm, 5:17 pm and 8:17 pm in Brisbane
+    - cron: "17 3,7,10,19,23 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency: update-profile
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/commits.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the new chart
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Update commit chart"
+          git pull --rebase
+          git push

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Commits per day over the last 30 days: 12 in total, with the most on 25 Dec (10)." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">
+  <text x="4" y="24" font-size="22" font-weight="600" fill="#1f2328">12 public commits in the last 30 days</text>
+  <path d="M72 264H708" stroke="#d1d9e0"/><text x="62" y="270" text-anchor="end" fill="#59636e">0</text>
+  <path d="M72 225.6H708" stroke="#d1d9e0"/><text x="62" y="231.6" text-anchor="end" fill="#59636e">2</text>
+  <path d="M72 187.2H708" stroke="#d1d9e0"/><text x="62" y="193.2" text-anchor="end" fill="#59636e">4</text>
+  <path d="M72 148.8H708" stroke="#d1d9e0"/><text x="62" y="154.8" text-anchor="end" fill="#59636e">6</text>
+  <path d="M72 110.39999999999998H708" stroke="#d1d9e0"/><text x="62" y="116.39999999999998" text-anchor="end" fill="#59636e">8</text>
+  <path d="M72 72H708" stroke="#d1d9e0"/><text x="62" y="78" text-anchor="end" fill="#59636e">10</text>
+  <path fill="#257de0" d="M669.204 264V76q0 -4 4 -4H679.1959999999999q4 0 4 4V264Z"/>
+  <path fill="#257de0" d="M690.404 264V229.6q0 -4 4 -4H700.396q4 0 4 4V264Z"/>
+  <text x="676.1999999999999" y="64" text-anchor="middle" font-weight="600" fill="#1f2328">10</text>
+  <text x="103.8" y="290" text-anchor="middle" fill="#59636e">28 Nov</text>
+  <text x="252.2" y="290" text-anchor="middle" fill="#59636e">5 Dec</text>
+  <text x="400.59999999999997" y="290" text-anchor="middle" fill="#59636e">12 Dec</text>
+  <text x="549" y="290" text-anchor="middle" fill="#59636e">19 Dec</text>
+  <text x="708" y="290" text-anchor="end" fill="#59636e">26 Dec</text>
+  <text transform="translate(20 168) rotate(-90)" text-anchor="middle" fill="#59636e">Commits</text>
+  <text x="390" y="322" text-anchor="middle" fill="#59636e">Date</text>
+</svg>
