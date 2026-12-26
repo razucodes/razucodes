@@ -19,10 +19,10 @@ I build web apps end to end: a React front end, a Node.js API, a PostgreSQL data
 <details>
 <summary>Skills as text</summary>
 
-- **Front end:** TypeScript, React, Next.js, Astro, HTML, CSS, Vite
-- **Back end:** Node.js, Express, Fastify, PostgreSQL
+- **Front end:** TypeScript, React, Next.js, HTML, CSS, Vite
+- **Back end:** Node.js, Express, PostgreSQL
 - **Testing:** Vitest, React Testing Library, Playwright, ESLint
-- **Shipping:** Docker, GitHub Actions, Prometheus
+- **Shipping:** Docker, GitHub Actions
 
 </details>
 
