@@ -6,14 +6,14 @@
   <path d="M72 148.8H708" stroke="#3d444d"/><text x="62" y="154.8" text-anchor="end" fill="#9198a1">6</text>
   <path d="M72 110.39999999999998H708" stroke="#3d444d"/><text x="62" y="116.39999999999998" text-anchor="end" fill="#9198a1">8</text>
   <path d="M72 72H708" stroke="#3d444d"/><text x="62" y="78" text-anchor="end" fill="#9198a1">10</text>
-  <path fill="#c6d15f" d="M605.604 264V76q0 -4 4 -4H615.596q4 0 4 4V264Z"/>
-  <path fill="#c6d15f" d="M626.804 264V95.19999999999999q0 -4 4 -4H636.7959999999999q4 0 4 4V264Z"/>
-  <text x="612.6" y="64" text-anchor="middle" font-weight="600" fill="#f0f6fc">10</text>
-  <text x="103.8" y="290" text-anchor="middle" fill="#9198a1">1 Dec</text>
-  <text x="252.2" y="290" text-anchor="middle" fill="#9198a1">8 Dec</text>
-  <text x="400.59999999999997" y="290" text-anchor="middle" fill="#9198a1">15 Dec</text>
-  <text x="549" y="290" text-anchor="middle" fill="#9198a1">22 Dec</text>
-  <text x="708" y="290" text-anchor="end" fill="#9198a1">29 Dec</text>
+  <path fill="#c6d15f" d="M584.404 264V76q0 -4 4 -4H594.396q4 0 4 4V264Z"/>
+  <path fill="#c6d15f" d="M605.604 264V95.19999999999999q0 -4 4 -4H615.596q4 0 4 4V264Z"/>
+  <text x="591.4" y="64" text-anchor="middle" font-weight="600" fill="#f0f6fc">10</text>
+  <text x="103.8" y="290" text-anchor="middle" fill="#9198a1">2 Dec</text>
+  <text x="252.2" y="290" text-anchor="middle" fill="#9198a1">9 Dec</text>
+  <text x="400.59999999999997" y="290" text-anchor="middle" fill="#9198a1">16 Dec</text>
+  <text x="549" y="290" text-anchor="middle" fill="#9198a1">23 Dec</text>
+  <text x="708" y="290" text-anchor="end" fill="#9198a1">30 Dec</text>
   <text transform="translate(20 168) rotate(-90)" text-anchor="middle" fill="#9198a1">Commits</text>
   <text x="390" y="322" text-anchor="middle" fill="#9198a1">Date</text>
 </svg>
